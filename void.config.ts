@@ -13,6 +13,7 @@ export default defineConfig({
 			enabled: true,
 		},
 		preview_urls: true,
+		previews: {},
 		routes: [
 			{
 				pattern: 'api.thasmo.com',
