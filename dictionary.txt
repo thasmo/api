@@ -17,3 +17,4 @@ esbuild
 workerd
 voidzero
 tsrs
+tinypool
