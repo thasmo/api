@@ -1,0 +1,15 @@
+version: 2
+
+registries:
+  vlt:
+    type: npm-registry
+    url: https://registry.vlt.io/upstream/npm/
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    registries:
+      - vlt
