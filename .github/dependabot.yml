@@ -4,7 +4,7 @@ registries:
   vlt:
     type: npm-registry
     url: https://registry.vlt.io/upstream/npm/
-    token: anonymous
+    token: ${{secrets.VLT_TOKEN}}
 
 updates:
   - package-ecosystem: npm
